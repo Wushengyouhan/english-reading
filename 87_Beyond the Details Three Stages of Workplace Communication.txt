@@ -1,0 +1,52 @@
+Early in a technical career, demonstrating subject matter expertise is essential. You build credibility by mastering details, solving difficult problems, and showing that you understand the work. But as your responsibilities grow, the communication skills that established your credibility may no longer be enough.
+
+I recently asked two senior technical leaders, Lisa Hornschemeier, vice president of software development at Oracle, and Nicholas Schmidt, CTO at bp, how their communication challenges had evolved throughout their careers.
+
+Their experiences revealed a progression: Early on, communication is about establishing credibility and being understood. Mid-career, it becomes about communicating recommendations and influencing decisions. At senior levels, it increasingly involves listening, building coalitions, and recognizing others' expertise.
+
+Early career: Establish credibility and make yourself understood.
+
+When starting out, technical professionals often must prove they know what they're talking about. However, people must understand what you're saying before they can appreciate your expertise.
+
+For Hornschemeier, confidence was a major early career challenge. "I had to learn to trust my knowledge, prepare thoroughly, and communicate with confidence," she explained.
+
+Schmidt faced a different challenge. Growing up in a technical household, he became accustomed to environments filled with technical language. He had to translate complex engineering concepts for people who didn't share his vocabulary.
+
+Without a formal degree, preparation was especially important. "I studied, I rehearsed, I researched the audience before walking in," he said.
+
+Mid-career: Communicate recommendations, not just information.
+
+As technical professionals gain experience, they're often expected to influence colleagues outside their departments and take on broader responsibilities. At this stage, explaining what you did is no longer sufficient.
+
+Hornschemeier identified clarity as a critical differentiator. "Leaders need to understand not only what you are suggesting, but why it matters and what outcome you expect," she said.
+
+Schmidt developed these abilities deliberately. He sought mentors who understood both technical work and business outcomes. He also put himself in unfamiliar communication situations, including teaching small groups and working abroad, where English couldn't be assumed to be a shared language.
+
+"Travelling forced precision with language in a way nothing else did," he shared.
+
+Senior leadership: Bring out what others know.
+
+At senior levels, effectiveness increasingly depends on working with people who have different knowledge, priorities, and perspectives.
+
+Hornschemeier raised the issue of senior leaders becoming so focused on managing up that they spend less time communicating with the people doing the work. She believes leaders need to "stay close to their teams, listen to what is happening on the ground, and communicate with realism and empathy."
+
+Schmidt described a related shift in his thinking as he founded companies. He came to recognize that "everyone brings something to the table even if it isn't ones and zeros."
+
+Rather than feeling threatened by what he didn't know, he learned to build coalitions with people whose strengths complemented his weaknesses.
+
+"Founders who figure that out early save themselves years," Schmidt noted.
+
+Develop people for their next communication challenge.
+
+Although communication demands change, Hornschemeier identified one practice that remains valuable throughout a career: consistency and repetition. Her approach is simple: "Tell people what you are going to say, say it, and then summarize what you said."
+
+People get distracted, miss details, or interpret information differently. Reinforcing the central message improves understanding and retention. For technical leaders, the broader lesson is that communication development shouldn't stop once someone becomes effective in their current role.
+
+Help early career professionals explain technical concepts clearly. Give mid-career employees opportunities to make recommendations and communicate beyond their discipline. Prepare future senior leaders to listen, recognize expertise, and bring different perspectives together.
+
+Technical professionals spend years developing their subject matter expertise. Their ability to communicate that expertise must develop, too.
+
+SUMMARY
+Early in your career, communicate with confidence and make yourself clearly understood.
+Mid-career, share recommendations that explain what you suggest, why it matters and what outcome you expect, not just information.
+At senior levels, listen closely and bring people with different expertise together.
