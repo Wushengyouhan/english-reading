@@ -1,0 +1,18 @@
+Tiger Woods is a great athlete, one of the best golfers to have ever lived. He is probably in better shape than most people: he can run faster, lift more, and work quicker. He can probably mow a lawn faster than anyone else. But just because he can mow it fast, does that mean he should?
+
+Comparative advantage is the ability to produce a good or service at a lower opportunity cost than another person. Trade can create value for both sides, because each person concentrates on the activity with the lower opportunity cost. Absolute advantage is different. It is simply being faster or better at the task itself.
+
+David Ricardo set the idea down in 1817, in On the Principles of Political Economy and Taxation. Portugal, in his example, could make both wine and cloth with less labor than England. England had trouble producing wine and little trouble producing cloth. Portugal could make cloth more cheaply than England, and it could make wine even more cheaply still. Ricardo's conclusion was that Portugal should send extra wine and take English cloth. England's cost of making cloth did not change, and it got wine at a lower price. Each side specialized in the good where it had the comparative advantage.
+
+A side effect of trading this way is interdependence. Each party relies on the other for something. That arrangement holds while it remains in both sides' interest, and while nothing large interrupts it.
+
+Greg Mankiw puts the same logic in Principles of Microeconomics without leaning on countries. Differences in opportunity cost create the gains from trade. When each person specializes in the good for which they have a comparative advantage, total production in the economy rises, and this larger pie can make everyone better off. As long as two people have different opportunity costs, each can obtain a good at a lower price than it would cost to make it alone.
+
+Now the lawn. Suppose Tiger can mow it in two hours. In those same two hours he could film a television commercial for golf clubs and earn $100,000. Joe, the kid next door, needs four hours. In those four hours he could work at a nearby shop and earn $24. Tiger's opportunity cost is $100,000. Joe's is $24. Tiger has an absolute advantage in mowing: he finishes in less time. Joe has the comparative advantage, because his opportunity cost is lower. The gains from trade are large. If Tiger films the commercial and pays Joe more than $24 and less than $100,000, both of them are better off.
+
+A second picture makes the same point without famous names. Two men live on an isolated island. To survive they must carry water, fish, cook, and keep a shelter. The first is young, strong, and educated, and more productive at everything. He has an absolute advantage in all activities. The second is older and weaker. In some tasks the gap is large; in others it is small. It is still not in either man's interest to work in isolation. If they divide the work by comparative advantage, the younger man specializes where he is most productive. The older man concentrates on tasks where his productivity is only a little lower. Total production for the same labor rises, and both become richer.
+
+Being best at a job is not a reason to do it. The question is what you give up by doing it. Specialize where the opportunity cost is lowest. That is how two people, even when one is better at everything, both come out ahead.
+
+SUMMARY
+We don't simply choose what we are best at; we choose where the opportunity cost is lowest.
