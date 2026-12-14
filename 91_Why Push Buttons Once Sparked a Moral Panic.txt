@@ -1,0 +1,35 @@
+It's the epitome of the simple machine, in spirit if not, you know, technical definition: you press a button, and something happens. It's how elevators are called; how we let a friend know we're at their door; heck, it's literally how this article is being written, letter-by-letter, right now. It's hard to imagine a less offensive mechanism than the push button. But just about every development in history comes with its own moral panic.
+
+Push buttons are no exception. They started popping up everywhere in the late 19th century, starting in doorbells, then light switches, alarm clocks, flashlights, until eventually they were everywhere you looked. And people freaked out. But why?
+
+A Hot Button Issue
+
+The concept of "press this and something will happen" isn't all that new — the harpsichord has been around since the 14th century, and the organ is far older. But both are eminently understandable. Open a harpsichord's case, and you can see how the keys act like levers: you press one end, and the other rises, plucking a string to produce sound.
+
+Could the same be said of a doorbell? Even in the earliest days of electrical push buttons, the answer was generally thought to be "no" — and some believed that was a problem.
+
+"The fact that so often in modern America one may press a button and be served, seems to relieve one of any necessity for responsibility about what goes on behind the button," lamented educator and activist Dorothy Canfield Fisher in her 1916 childrearing guide Self-Reliance.
+
+"It is also apparent that for the naturally indolent mass of humanity, and for children with no experience of life, there is a great danger of coming to rely so entirely on the electric button and its slaves that the wheels of initiative will be broken, or at least become rusty from long disuse."
+
+In other words: having a device just work at the touch of a button would stop people from understanding how it worked — or even being interested in understanding it. For almost all of us, Fisher wasn't really wrong, was she?
+
+Modern Ignorance
+
+Unless you're an engineer, or just oddly interested, you probably don't know exactly how pressing a button becomes a called elevator or a switched TV channel. But that wasn't always the case.
+
+"At the end of the nineteenth century many laypersons had a working knowledge not only of electricity, but also of the buttons they pressed and the relationship between the two," wrote Rachel Plotnick, now an Associate Professor of Cinema and Media Studies at Indiana University Bloomington, in a 2012 paper.
+
+"In formal classroom settings, educators taught students in elementary schools how to create electric bells, buzzers, and buttons," she explained. Schools considered building these household devices an important part of science lessons. Magazines and books for children also encouraged them to investigate how bells and buttons worked, and explained how to build them from first principles.
+
+Pushing the Button
+
+If people were so worried about losing their curiosity and understanding, how come the push button is so ubiquitous today? Did the push button... win?
+
+"Unlike educators and hobbyists, many others, particularly those working in the electrical industry, promulgated a view of early push buttons as nonintimidating and effortless faces of electricity," Plotnick explained. "This meant lauding these switches for their ability to automatically deliver incredible electrical forces at a mere touch, without the necessity (or cause) for users' tinkering or in-depth understanding."
+
+People were happy to accept the ease of pressing a button and getting what they wanted, and companies encouraged that tendency. Kodak famously boasted, "You press the button, we do the rest." Deeper knowledge was increasingly difficult to obtain.
+
+The decline of electrical know-how didn't come unopposed. In the 1910s and 20s, experts advocated for a better understanding of how buttons and electrics worked together. But by then, so many things had buttons that people were used to them and didn't particularly care to learn more.
+
+"The button's simple design, on/off capabilities, and symbolic power meant that few people needed to know what happened behind the interface," Plotnick wrote. "It [was] unclear whether industry officials could turn back this tide."
