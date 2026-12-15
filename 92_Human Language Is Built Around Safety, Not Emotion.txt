@@ -1,0 +1,23 @@
+A new study challenges the widely accepted idea that word meanings are organized around emotion. After analyzing billions of words, scientists found that language may be shaped by something more basic: the need for safety.
+
+Researchers at the University of Vermont have found a new way to understand language, challenging a major assumption in psychology, linguistics, and artificial intelligence that has guided research for more than 70 years. Their study, published in Science Advances, presents "ousiometrics," a quantitative approach to studying essential meaning. The work suggests that language is not organized mainly around emotion, but around a deeper pattern shaped by power, danger, and order.
+
+For decades, many researchers have described meaning through three emotional dimensions: valence (positive vs. negative), arousal (excited vs. calm), and dominance (controlling vs. submissive), a model known as the VAD framework. The approach grew from influential work in the 1950s by Charles Osgood and others, and it has been widely used in psychology, linguistics, and artificial intelligence systems that analyze sentiment.
+
+The new analysis, based on billions of uses of more than 20,000 words across varied real-world texts, shows that this long-used framework has major weaknesses. The researchers used modern computational methods to identify a different set of basic meaning dimensions. They found that the VAD dimensions are not truly independent and can hide a more fundamental structure in language.
+
+The researchers argue that meaning is better captured by three independent dimensions: power (weak vs. powerful), danger (safe vs. dangerous), and structure (ordered vs. chaotic). The new framework explains more than 90% of the variation in meaning, compared with about 72% for the traditional VAD model.
+
+When the researchers studied word use across books, news, social media, and spoken language, one pattern appeared again and again. Language strongly favors words linked with safety over words linked with danger.
+
+This safety bias offers a new interpretation of the Pollyanna principle, a long-known idea in linguistics that language tends to skew positive. The new work suggests that the pattern is not simply about positive emotion. Instead, it reflects a deeper bias toward safety. "The Pollyanna principle's positivity bias," the study concludes, "is, in fact, a one-dimensional projection of an underlying safety bias."
+
+"This is a big observation that comes out of this work," said Peter Dodds, director of the UVM's Complex Systems Institute and senior author of the study. "Expressions of safety are crucial to all language."
+
+If language is tilted toward safety, then communication may have been shaped by evolutionary pressures connected to survival. Words do more than express emotions. They help people judge risk, identify threats, and coordinate behavior when the world is uncertain.
+
+To identify these patterns, the researchers built new tools for measuring meaning at large scale. One key tool is the "ousiometer," an instrument designed to quickly measure the essential meaning of large bodies of text and produce an average meaning score. Building on the team's earlier "hedonometer" (a happiness meter), the new tool can detect broad meaning patterns in texts ranging from Jane Austen novels and Arthur Conan Doyle's Sherlock Holmes stories to news, reference works and talk radio transcripts.
+
+One example in the study follows the "ousiometric trajectory" of an English translation of Victor Hugo's Les Miserables. The book's tangled path winds its way over a grid defined by four opposing pairs: dangerous and safe, weak and powerful, gentle and aggressive, and bad and good. This approach condenses the essential meaning of different sections of the novel as the story unfolds.
+
+The study also makes an important distinction between words as categories, known as "types," and words as they are actually used, known as "tokens." For example, as a category, "apple" is a type, and every time the word "apple" is used in a sentence is a token. Earlier work often treated words as if they mattered equally, no matter how often they appeared. By accounting for frequency of use, the team was able to uncover patterns that appear only in real language use, including the safety bias.
