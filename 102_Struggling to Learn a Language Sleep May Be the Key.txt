@@ -1,0 +1,24 @@
+Imagine this: you spend weeks studying a foreign language by conjugating verb tenses, wrestling with unique spelling and wondering what in the world makes "turnip" feminine in Italian but masculine in Spanish. But then when it comes time to put all that work into practice, you draw a blank. The right word escapes you.
+
+For Zhenghan Qi, a communication sciences and disorders professor at Northeastern University Bouvé College of Health Sciences, the answer may hinge on what happens long after the books close — sleep. Her ongoing five-year study compares morning and evening training on unfamiliar Hindi speech sounds among participants who had never studied Hindi. Early findings suggest evening training may have an edge, but the team doesn't have conclusive results yet.
+
+"Sleep is an active part of learning and memory," Qi said, referring to previous research that provides solid evidence for this idea. While a memory might form during the day, there's no guarantee it will take root, clinical sleep educator Lauri Leadley told Northeastern Global News. Sleep is the time when the brain "reviews and organizes what we experienced and learned during the day, so a day of study or learning can translate to better recall of the information."
+
+People cycle through different stages throughout the night, and each supports learning and memory in specific ways, Qi said. There's the rapid eye movement (REM) stage, best known for dreams. Research suggests REM sleep plays a particularly important role in cementing underlying language patterns, including aspects of speech and pronunciation, which are known as implicit knowledge.
+
+Then there's deep sleep — a period of heavy-duty restoration, which is also when memories move from short-term into long-term storage. Specific information, such as new words and their meanings — known as explicit knowledge — gets consolidated during this stage.
+
+"That isn't to say we can't learn while awake," Tony Cunningham, director of the Center for Sleep and Cognition, a research facility that studies how sleep shapes memory and emotional health, told Northeastern Global News. But sleep provides a particularly important window for consolidating what the brain took in during the day, he said. "For a language learner, that's the difference between memorizing a word and having it integrate with the vocabulary and grammar you already have," he added.
+
+To find out if there's a relationship between when you study and knowledge retention, Qi's lab recruited participants who learned a sample language task. They completed three days of at-home speech training either in the morning or evening. They also tracked their sleep duration and quality with a watch-like device.
+
+The challenge was learning to distinguish two unfamiliar speech sounds that can seem virtually identical to an untrained ear. Hindi, spoken in many parts of the Indian subcontinent, was chosen because it was one that the test subjects had never studied and because it contained the type of challenging sound contrast the researchers needed to measure how well people could learn a new speech distinction.
+
+The participants learned to associate each sound with a visual object, getting immediate feedback. A week later, they returned to the lab to see how well they could still tell the sounds apart. The participants wore sensors placed on their scalp to let the researchers get a real-time readout showing if the brain's response to the sounds was different. It served as a sign that the subjects learned to distinguish them. The sensors picked up the brain's electrical activity through a method called electroencephalography (EEG). Researchers also tracked how well they retained the knowledge through on-site tests.
+
+Qi also wants to see whether a natural tendency toward learning in the evening or morning — a concept known as chronotype — plays a role. The researchers also noticed an advantage among night owls with learning these difficult speech contrasts.
+
+As more people join the study, analysis of sleep-tracking data could reveal what role the quality and duration of sleep play in retaining information learned during the day. After all, as Leadley said, "even if someone spends hours studying, inadequate or disrupted sleep can interfere with the brain's ability to retain that information."
+
+SUMMARY
+Sleep is an active part of language learning: it consolidates new words and speech patterns, so inadequate or disrupted sleep can keep even hours of study from taking root.
